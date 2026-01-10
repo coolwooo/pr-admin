@@ -253,6 +253,11 @@
       "calendar": "Calendar",
       "pricing": "Pricing"
     },
+    "mokuai": {
+      "title": "Module Center",
+      "note": "Note",
+      "slider": "Slider"
+    },
     "article": {
       "title": "Article",
       "articleList": "Article List",

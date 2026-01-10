@@ -253,6 +253,11 @@
       "calendar": "日历",
       "pricing": "定价"
     },
+    "mokuai": {
+      "title": "模块管理",
+      "note": "标签",
+      "slider": "滑块"
+    },
     "article": {
       "title": "文章管理",
       "articleList": "文章列表",
